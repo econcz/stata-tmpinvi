@@ -1,4 +1,4 @@
-*! version 2.0.0  27nov2026  I I Bolotov
+*! version 2.1.0  05dec2026  I I Bolotov
 program define tmpinvi, eclass byable(recall)
 	version 16.0
 	/*
@@ -12,10 +12,12 @@ program define tmpinvi, eclass byable(recall)
 		(get()).
 
 		tmpinvl2 is called with l2, or with alpha(1) unless python is specified;
-		tmpinv otherwise.
+		tmpinv otherwise. The results of tmpinv and tmpinvl2 in e() are kept,
+		e.g. e(sweeps), e(converged), e(check_change) and e(check_residual) of
+		a reduced model.
 
 		Author: Ilya Bolotov, MBA, Ph.D.
-		Date: 27 November 2026
+		Date: 5 December 2026
 	*/
 	tempfile tmpf
 	tempname M bval solution
