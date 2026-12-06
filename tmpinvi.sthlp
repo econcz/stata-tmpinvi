@@ -474,10 +474,14 @@ The same estimator is available in Python
 ({browse "https://pypi.org/project/pytmpinvi/":pytmpinvi}), R
 ({browse "https://cran.r-project.org/package=rtmpinvi":rtmpinvi}), Julia
 ({browse "https://github.com/econcz/TMPinvi.jl":TMPinvi.jl}, a port of
-rtmpinvi) and MATLAB ({browse "https://github.com/econcz/mtmpinvi":mtmpinvi}),
-whose Julia and MATLAB ports follow the CLSP 5.0 methodology; their READMEs
-contain similar examples with their output (examples with random data differ by
-the random-number generator).
+rtmpinvi) and MATLAB ({browse "https://github.com/econcz/mtmpinvi":mtmpinvi},
+which needs the Optimization Toolbox only for {it:α} < 1). The MATLAB package
+is also on
+{browse "https://www.mathworks.com/matlabcentral/fileexchange/185407-mtmpinvi":MATLAB Central File Exchange}
+and, as {cmd:matlab-mtmpinvi}, in the conda channel {cmd:ilyabolotov}. Like
+this command, the Julia and MATLAB ports follow the CLSP 5.1 methodology; their
+READMEs contain similar examples with their output (examples with random data
+differ by the random-number generator).
 
 {marker examples}{...}
 {title:Examples}
